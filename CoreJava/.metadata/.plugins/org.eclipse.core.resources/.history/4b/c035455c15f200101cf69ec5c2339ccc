@@ -1,0 +1,21 @@
+package day6;
+
+public class Demo1
+{
+	public static void main(String[] args)
+	{
+		/*xpath: "//" means any decendant or any child
+		 * 
+		 * "/.." parent element 
+		 * 
+		 * "/descendant::td[1]" any descendant 
+		 *
+		 * "//td[text()='java']/ancestor::html" any ancestor any parent
+		 * 
+		 * //td[text()='java']/following-sibling::td --> below element or following element or younger sibling.
+		 * 
+		 * //td[text()='java']/preceding-sibling::td--> above element or elder sibling.
+		 * 
+		 */
+	}	
+}

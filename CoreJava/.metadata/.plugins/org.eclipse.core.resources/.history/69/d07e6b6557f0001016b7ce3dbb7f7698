@@ -1,0 +1,30 @@
+package exceptionHandling;
+
+public class Demo6 
+{
+	static void m1()
+	{
+		System.out.println("start of m1 method");
+		m2();
+		System.out.println("end of m1 method");
+	}
+	static void m2()
+	{
+		System.out.println("start of m2 method");
+		try
+		{
+			System.out.println(10/0);//exception occured here 
+		}
+		catch (Exception e) 
+		{
+			
+		}
+		
+		System.out.println("end of m2 method");//next line is not executed.
+	}
+	public static void main(String[] args) 
+	{
+		System.out.println("main method start");
+		Demo6.m1();
+	}
+}

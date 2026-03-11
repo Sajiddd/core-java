@@ -1,0 +1,35 @@
+package exceptionHandling;
+
+public class Demo1 
+{
+	public static void main(String[] args) 
+	{
+		/*
+		 *  Exception: UnExpected event is called as Exception.
+		 * example: number divided by zero. we cannot divide a number by zero. so we get exception.
+		 * 
+		 * points to remember: 
+		 * 1. if our code runs properly and completely or successfully then it called as normal termination.
+		 * 2. in our code if we get an exception and if we dont handle it, then it is called as abnormal termination.
+		 * 3. in our code if we get exception and if we handled it, then it is called as Graceful termination.
+		 * 
+		 * we handle Exception using try catch block
+		 * we place the risky code inside the try block
+		 * in catch block we print the stack trace means track of exception like it prints the line number
+		 * and name of the exception
+		 * 
+		 * if we handle exception in try block then control goes to execute below the exception line and executes it
+		 * and then the control goes to the catch block and executes whatever the code is.
+		 * 	if we handle the exception then also the code below exception line is not executed
+			in short if we handle or dont handle the exception in try block, code written in try block will not execute
+			control directly goes to the catch block and executes code present in the catch block.
+			so because of this reason we should not wirte any other code in try block
+			we should only write risky code in try block.
+		 */
+		
+		//if our code runs properly and completely or successfully then it called as normal termination.
+		System.out.println("start");
+		System.out.println(10/5);
+		System.out.println("end");
+	}
+}

@@ -1,0 +1,15 @@
+package exceptionHandling;
+
+public class Demo1 
+{
+	public static void main(String[] args) 
+	{
+		/* Exception: UnExpected event is called as Exception.
+		 * example: number divided by zero. we cannot divide a number by zero. so we get exception.
+		 * 
+		 * if our code runs properly and completely or successfully then it called as normal termination.
+		 * in our code if we get an exception and if we dont handle it, then it is called as abnormal termination.
+		 * 
+		 */
+	}
+}

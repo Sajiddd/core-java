@@ -1,0 +1,43 @@
+package fileHandling;
+import java.io.FileInputStream;
+import java.io.FileOutputStream;
+import java.util.Properties;
+
+public class Demo1 
+{
+	public static void main(String[] args) throws Exception {
+		
+	/* Properties: is a class which stores values based on the key and values, it comes under map.
+	 *  we store the data into the properties file,
+	 *  we read the data from the propereties file,
+	 *  we open the properties file using properties class using load method.
+	 *  
+	 *  we use FileInputStream class to write the data into the properties file.
+	 *  we use FileOutPutStream class to save the data into the properties file.
+	 * 
+	 *  first we have to create file 
+	 *  click on src folder, new , select file , 
+	 */
+		
+	Properties properties=new Properties();
+	//open the file
+	properties.load(new FileInputStream("./src/fileHandling/settings.properties"));
+	//read the data from the file
+	//if we specify the "key" it prints its value
+	System.out.println(properties.getProperty("browser"));
+	System.out.println(properties.getProperty("username"));
+	//if we specify the duplicate key then it prints the latest key value. because key will not allow duplicate.
+	System.out.println(properties.getProperty("username"));
+	
+	//write to the file 
+	properties.setProperty("browser","firefox");
+	properties.setProperty("version", "12");
+	
+	//saving the file
+	//using FileOutputStream class it takes two arguments file path and comments.
+	properties.store(new FileOutputStream("./src/settings.properties"), "changes made by sajid");
+	
+	System.out.println(properties.getProperty("browser"));
+	properties.store(new FileOutputStream("./src/settings.properties"), "changes made by sajid");
+	}
+}

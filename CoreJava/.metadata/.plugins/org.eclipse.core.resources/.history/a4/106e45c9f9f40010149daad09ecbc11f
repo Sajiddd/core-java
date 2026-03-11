@@ -1,0 +1,39 @@
+package day9;
+import java.io.IOException;
+import java.util.List;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+import io.github.bonigarcia.wdm.WebDriverManager;
+
+public class Demo4 
+{
+	static
+	{
+		WebDriverManager.chromedriver().setup();
+	}
+	public static void main(String[] args) throws IOException, InterruptedException
+	{
+		/* findElements() method: 
+		 * returns all the matching elements. returns multiple web elements.
+		 * return type is List<WebElement>
+		 * List uses ArrayList class internally.
+		 * 
+		 * purpose of using ArrayList.
+		 * ArrayList Advantages:
+		 * 1. dynamic in size,
+		 * 2. index is supported,
+		 * 3. insertion order is preserved,
+		 * 4. duplicate values are allowed,
+		 * 5. allows us to store multiple objects.
+		 * Note: internal Data structure of ArrayList is Array.
+		 */
+		WebDriver driver=new ChromeDriver();
+		driver.get("file:///C:/Users/Asus/OneDrive/Desktop/Selenium%20Practice/day9sample.html");
+		List<WebElement> allElements = driver.findElements(By.xpath("//input[@type='text']"));
+		System.out.println(allElements.size());
+	}
+}

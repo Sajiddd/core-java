@@ -1,0 +1,17 @@
+package exceptionHandling;
+
+public class Demo5 
+{
+	static void m1()
+	{
+		
+	}
+	static void m2()
+	{
+		
+	}
+	public static void main(String[] args) 
+	{
+		
+	}
+}

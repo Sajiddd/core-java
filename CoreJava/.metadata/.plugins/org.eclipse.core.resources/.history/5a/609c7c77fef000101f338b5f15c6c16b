@@ -1,0 +1,10 @@
+package array;
+
+public class Demo9 
+{
+	public static void main(String[] args)
+	{
+		//adding duplicate array elements to the set to return unique elements of array.
+		
+	}
+}

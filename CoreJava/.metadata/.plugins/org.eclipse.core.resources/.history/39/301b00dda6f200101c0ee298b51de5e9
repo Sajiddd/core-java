@@ -1,0 +1,45 @@
+package day8;
+import org.openqa.selenium.By;
+import org.openqa.selenium.Rectangle;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class Demo2 
+{
+	static
+	{
+		System.setProperty("webdriver.chrome.driver","./driver1/chromedriver.exe");
+	}
+	public static void main(String[] args) throws InterruptedException
+	{
+		//Automation script for day8sample.html 
+		//open the browser
+		WebDriver driver=new ChromeDriver();
+		//enter the url
+		driver.get("file:///C:/Users/Asus/OneDrive/Desktop/Selenium%20Practice/day8sample.html?");
+		//getting the elements location, horizontal "X" and vertical "Y" distance.
+		//Horizontal distance means distance from left screen to element, vertical means top screen to element.
+		int xAxis = driver.findElement(By.id("A1")).getLocation().getX();
+		System.out.println("element's x axis "+xAxis);
+		int yAxis = driver.findElement(By.id("A1")).getLocation().getY();
+		System.out.println("element's y axis "+yAxis);
+		//element hieght
+		int height = driver.findElement(By.id("A1")).getSize().getHeight();
+		System.out.println("element height "+height);
+		int width = driver.findElement(By.id("A1")).getSize().getWidth();
+		System.out.println("element width "+width);
+		/*Note: if you want all the above details of element like
+		 * location: x axis, y axis, 
+		 * size: height, width.
+		 * use getRect() method on web element
+		 * it returns object of the Rectangle class, use the Rectangle class 
+		 * use the Object of Rectangle class and call the x axis, y axis, 
+		 * size: height, width methods. 
+		 */
+		Rectangle rect = driver.findElement(By.id("A1")).getRect();
+		System.out.println(rect.getX());
+		System.out.println(rect.getY());
+		System.out.println(rect.getHeight());
+		syso
+	}
+}

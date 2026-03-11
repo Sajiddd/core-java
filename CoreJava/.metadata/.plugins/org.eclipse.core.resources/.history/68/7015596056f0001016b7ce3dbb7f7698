@@ -1,0 +1,25 @@
+package exceptionHandling;
+
+public class Demo1 
+{
+	public static void main(String[] args) 
+	{
+		/* Exception: UnExpected event is called as Exception.
+		 * example: number divided by zero. we cannot divide a number by zero. so we get exception.
+		 * 
+		 * points to remember: 
+		 * 1. if our code runs properly and completely or successfully then it called as normal termination.
+		 * 2. in our code if we get an exception and if we dont handle it, then it is called as abnormal termination.
+		 * 3. in our code if we get exception and if we handled it, then it is called as Graceful termination.
+		 * 
+		 * we handle Exception using try catch block
+		 * we place the risky code inside the try block
+		 * 
+		 */
+		
+		//if our code runs properly and completely or successfully then it called as normal termination.
+		System.out.println("start");
+		System.out.println(10/5);
+		System.out.println("end");
+	}
+}

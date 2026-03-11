@@ -1,0 +1,44 @@
+package exceptionHandling;
+
+public class Demo6 
+{
+	/*		if we handle the exception then also the code below exception line is not executed
+			in short if we handle or dont handle the exception in try block, code written in try block will not execute
+			control directly goes to the catch block and executes code present in the catch block.
+			so because of this reason we should not wirte any other code in try block
+			we should only write risky code in try block.
+	 * 
+	 */
+	static void m1()
+	{
+		System.out.println("start of m1 method");
+		m2();
+		System.out.println("end of m1 method");
+	}
+	static void m2()
+	{
+		System.out.println("start of m2 method");
+		try
+		{
+			System.out.println(10/0);//exception occured here 
+			System.out.println("try block");
+		}
+		catch (Exception e) 
+		{
+			e.printStackTrace();//this will print the whole details of the exception.
+			//if you only want to print the message or description of the exception
+			String msg = e.getMessage();//this only prints the description of exception: "/ by zero"
+			System.out.println(msg);
+			System.out.println("catch block");
+			//printing name of the exception and in which class it is present
+			e.getClass().getName();
+		}
+		
+		System.out.println("end of m2 method");//next line is not executed.
+	}
+	public static void main(String[] args) 
+	{
+		System.out.println("main method start");
+		Demo6.m1();
+	}
+}

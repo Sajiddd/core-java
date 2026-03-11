@@ -1,0 +1,13 @@
+package day8;
+
+public class Demo1 
+{
+	static
+	{
+		System.setProperty("webdriver.chrome.driver","./driver1/chromedriver.exe");
+	}
+	public static void main(String[] args)
+	{
+		//Automation script for day8sample.html 
+	}
+}

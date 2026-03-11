@@ -1,0 +1,31 @@
+package stringContinued;
+
+public class Demo12 
+{
+	//converting given string's characters lower to upper, upper to lower.
+	
+	public static void main(String[] args)
+	{
+		String name="SAjiD";
+		char[] charArray = name.toCharArray();
+		
+		for(char ch:charArray)
+		{
+			if(ch=='A' && ch=='Z')
+			{
+				//converting char to int 
+				int i=ch;
+				i+=32;//adding 32 to number so it becomes the ascii value of small letters.
+				ch=(char)i;//converting number back to character to display small characters.
+				System.out.println(ch);
+			}
+			else
+			{
+				int i=ch;
+				i-=32;
+				char v=(char)i;
+				System.out.println(v);
+			}
+		}
+	}
+}

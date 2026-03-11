@@ -1,0 +1,48 @@
+package day6;
+
+public class Demo1
+{
+	public static void main(String[] args)
+	{
+		/*xpath shortcuts : "//" means any decendant or any child
+		 * 
+		 * "/.." parent element 
+		 * 
+		 * "/descendant::td[1]" any descendant 
+		 *
+		 * "//td[text()='java']/ancestor::html" any ancestor any parent
+		 * 
+		 * //td[text()='java']/following-sibling::td --> below element or following element or younger sibling.
+		 * 
+		 * //td[text()='java']/preceding-sibling::td--> above element or elder sibling.
+		 * //td[text()='200']/preceding-sibling::td[1]--> in this index values are reverse in order.
+		 * 
+		 * 
+		 * Independent dependent xpath:
+		 * static element or element which will not change is called as independent element.
+		 * dynamic element, element who's values change is called as dependent element 
+		 * dependent element is always dependent on independent element,
+		 * example: iphone and its price in amazon website.
+		 * price will change so it is called as dynamic element. or dependent element 
+		 * iphone is static element or independent element.
+		 * 
+		 * approach to get this elements is to use independent dependent xpath.
+		 * 
+		 * we always inspect or start or write the xpath from the dependent element 
+		 * and we go till traverse till back to there common parent 
+		 * and then from their we go forward till dependent element. 
+		 *  
+		 * 
+		 * 
+		 * 
+		 * 
+		 * 
+		 * 
+		 * 
+		 * 
+		 * 
+		 * 
+		 * 
+		 */
+	}	
+}

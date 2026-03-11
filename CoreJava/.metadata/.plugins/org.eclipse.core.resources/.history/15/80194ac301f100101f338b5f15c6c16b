@@ -1,0 +1,11 @@
+package exceptionHandling;
+
+public class Demo7 
+{
+	String s;
+	
+	public static void main(String[] args) 
+	{
+		
+	}
+}

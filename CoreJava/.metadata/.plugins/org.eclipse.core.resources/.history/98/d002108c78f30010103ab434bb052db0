@@ -1,0 +1,23 @@
+package day9;
+
+import org.openqa.selenium.TakesScreenshot;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class Demo2 
+{
+	static
+	{
+		System.setProperty("webdriver.chrome.driver", "./driver1.chomedriver.exe");
+	}
+	public static void main(String[] args)
+	{
+		WebDriver driver=new ChromeDriver();
+		driver.get("https://online.actitime.com/xyz1/login.do");
+		/*to take the screen shot of the full page, 
+		 * we should type cast our webdriver interface to TakesScreenShot interface
+		 */
+		TakesScreenshot t = (TakesScreenshot)driver;
+		
+	}
+}

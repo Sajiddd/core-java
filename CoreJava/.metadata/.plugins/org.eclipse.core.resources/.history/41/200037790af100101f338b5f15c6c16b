@@ -1,0 +1,22 @@
+package exceptionHandling;
+
+public class Demo11 
+{
+	public static void main(String[] args) 
+	{
+		/*Checked Exception: whenever it is mandatory to handle the exception before compiling the code 
+		 * is called as Checked Exception.
+		 * 
+		 */
+		
+		//Example
+		try 
+		{
+			Thread.sleep(1000);
+		} 
+		catch (InterruptedException e) 
+		{
+			e.printStackTrace();
+		}
+	}
+}

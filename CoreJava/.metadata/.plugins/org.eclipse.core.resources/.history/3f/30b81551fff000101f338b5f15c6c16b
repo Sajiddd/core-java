@@ -1,0 +1,28 @@
+package array;
+import java.util.LinkedHashSet;
+
+public class Demo9 
+{
+	public static void main(String[] args)
+	{
+		//adding duplicate array elements to the set to return unique elements of array.
+		//creating array with duplicate elements
+		int[] array=new int[4];
+		array[0]=10;
+		array[1]=10;
+		array[2]=20;
+		array[3]=20;
+		
+		//adding array to the set.
+		//create a set
+		LinkedHashSet<Integer> set=new LinkedHashSet<Integer>();
+		
+		//iterating through each array element and adding each element to set.
+		for(int v:array)
+		{
+			set.add(v);`
+		}
+		System.out.println(set);
+		
+	}
+}

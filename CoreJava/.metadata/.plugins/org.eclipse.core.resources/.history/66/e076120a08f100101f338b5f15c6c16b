@@ -1,0 +1,22 @@
+package exceptionHandling;
+
+public class Demo10 
+{
+	String s="sajid";
+	
+	public static void main(String[] args) 
+	{
+		Demo10 d=new Demo10();
+		
+		//multiple exception types in single catch block.
+		System.out.println(d.s.length());
+//		try
+//		{
+//			
+//		}
+//		catch (Exception e)
+//		{
+//			
+//		}
+	}
+}

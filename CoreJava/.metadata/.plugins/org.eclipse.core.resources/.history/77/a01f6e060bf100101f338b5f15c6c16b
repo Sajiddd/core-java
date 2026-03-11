@@ -1,0 +1,32 @@
+package exceptionHandling;
+
+public class Demo11 
+{
+	public static void main(String[] args) 
+	{
+		/* types of Exceptions 
+		 * 1. Runtime Exception: we get at run time.
+		 * 2. Checked Exception: we should handle it before compiling the code. 
+		 * 
+		 * Checked Exception: whenever it is mandatory to handle the exception before compiling the code 
+		 * is called as Checked Exception.
+		 * 
+		 */
+		
+		//Example
+		try 
+		{
+			/* Thread is a class, in this class we have sleep() method,
+			 * which is used to slow down the execution or used to wait.
+			 * 1000 means it will wait for 1 second.
+			 * Thread.sleep(); is an example for Checked Exception
+			 * it is mandatory to us to handle the thread.sleep() before compiling the code.
+			 */
+			Thread.sleep(1000);
+		} 
+		catch (InterruptedException e) 
+		{
+			e.printStackTrace();
+		}
+	}
+}

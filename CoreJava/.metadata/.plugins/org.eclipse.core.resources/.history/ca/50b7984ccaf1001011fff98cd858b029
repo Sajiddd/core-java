@@ -1,0 +1,22 @@
+package day5;
+
+public class Demo1 
+{
+	public static void main(String[] args) 
+	{
+		/*
+		 * we can also use attribute name and attribute value in 
+		 * Relative xpath//input[@name='username'] syntax same as css selector 
+		 * difference is here we should specify "@".
+		 * 
+		 * we use "and" in between two xpaths to indiacate both the xpath conditions should match.
+		 * "or" any one xpath should match.
+		 * "not" to reverse the condition.
+		 */
+		
+		//xpath for username textfield //input[@name='username']
+		//xpath for password textfield //input[@type='password' and @name='pwd']
+		//xpath for checkbox //input[@type='checkbox' or @name='remember']
+		//xpath for login button //div[text()='Login ']
+	}
+}

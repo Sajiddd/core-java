@@ -1,0 +1,27 @@
+package exceptionHandling;
+
+public class Demo4 
+{
+	public static void main(String[] args) {
+		/*
+		 * if we handle exception in try block then control goes to below the exception line and executes it
+		 * and then the control goes to the catch block and executes whatever the code is.
+		 * 
+		 * if we dont handle exception in try block then control dosent goes to the next line of exception
+		 * and then the control goes to the catch block and executes whatever the code is.
+		 */
+		System.out.println("Start");
+		
+		try 
+		{
+			System.out.println(10/0);
+			System.out.println("try block");//this code becomes dead code.
+		}
+		catch (Exception e) 
+		{
+			System.out.println("catch block");
+		}
+		
+		System.out.println("End");
+	}
+}

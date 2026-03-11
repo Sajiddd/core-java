@@ -1,0 +1,12 @@
+package day8;
+
+public class Demo1 
+{
+	static {
+		
+	}
+	public static void main(String[] args)
+	{
+		
+	}
+}

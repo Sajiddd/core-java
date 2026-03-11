@@ -1,0 +1,44 @@
+package exceptionHandling;
+
+public class Demo11 
+{
+	public static void main(String[] args) 
+	{
+		/* types of Exceptions 
+		 * 1. Checked Exception: compiler will check the exception before compiling the code 
+		 * is called as checked Exception. or compiler will make us to handle the exception 
+		 * before compiling is called as Checked Exception.
+		 * 
+		 * 2. Unchecked Exception: compiler will not check the exception, before compiling the code
+		 * is called as Checked Exception.
+		 * it is not mandatory to handle exception before compiling is called as unchecked exception.
+		 * 
+		 */
+		
+		//Example for Unchecked Exception
+		//compiler will not check before compiling.
+		try
+		{
+			System.out.println(10/0);
+		}
+		catch (ArithmeticException e) {
+			System.out.println(e.getClass().getName());
+		}
+		
+		//Example for checked Exception
+		try 
+		{
+			/* Thread is a class, in this class we have sleep() method,
+			 * which is used to slow down the execution or used to wait.
+			 * 1000 means it will wait for 1 second.
+			 * Thread.sleep(); is an example for Checked Exception
+			 * it is mandatory to us to handle the thread.sleep() before compiling the code.
+			 */
+			Thread.sleep(500);
+		} 
+		catch (InterruptedException e)
+		{
+			
+		}
+	}
+}

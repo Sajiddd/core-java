@@ -1,0 +1,12 @@
+package exceptionHandling;
+
+public class Demo8 
+{
+	String s;
+	public static void main(String[] args) 
+	{
+		//single try block can have multiple catch blocks
+		
+		
+	}
+}

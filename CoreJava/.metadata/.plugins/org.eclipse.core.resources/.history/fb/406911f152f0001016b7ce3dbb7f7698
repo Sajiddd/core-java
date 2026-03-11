@@ -1,0 +1,12 @@
+package exceptionHandling;
+
+public class Demo3 
+{
+	public static void main(String[] args) 
+	{
+		//in our code if we get exception and if we handled it, then it is called as Graceful termination.
+		System.out.println("start");
+		System.out.println(10/0);
+		System.out.println("end");
+	}
+}

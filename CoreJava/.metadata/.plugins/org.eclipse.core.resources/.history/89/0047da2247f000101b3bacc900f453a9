@@ -1,0 +1,30 @@
+package map;
+
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+import java.util.Properties;
+
+public class Demo1 
+{
+	public static void main(String[] args) throws Exception {
+		
+	/* Properties: is a class which stores values based on the key and values, it comes under map.
+	 *  we store the data into the properties file,
+	 *  we read the data from the propereties file,
+	 *  we open the properties file using properties class using load method.
+	 *  
+	 *  we use FileInputStream class to write the data into the properties file.
+	 *  we use FileOutPutStream class to save the data into the properties file.
+	 * 
+	 *  first we have to create file 
+	 *  click on src folder, new , select file , 
+	 */
+		
+		Properties properties=new Properties();
+		//open the file
+		properties.load(new FileInputStream("./src/settings.properties"));
+		
+		
+		
+	}
+}

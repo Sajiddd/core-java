@@ -1,0 +1,21 @@
+package exceptionHandling;
+
+public class Demo3 
+{
+	public static void main(String[] args) 
+	{
+		//in our code if we get exception and if we handled it, then it is called as Graceful termination.
+		System.out.println("start");
+		try
+		{
+			System.out.println(10/0);//risky code we put inside the try block
+		}
+		catch (Exception e) 
+		{
+			System.out.println("Exception handled using try catch block");
+		}
+		
+		System.out.println("end");
+		
+	}
+}

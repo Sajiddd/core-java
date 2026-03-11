@@ -1,0 +1,14 @@
+package day5;
+
+public class Demo1 
+{
+	public static void main(String[] args) 
+	{
+		/*
+		 * we can also use attribute name and attribute value in 
+		 * Relative xpath//input[@name='username'] syntax same as css selector 
+		 * difference is here we should specify "@".
+		 * 
+		 */
+	}
+}

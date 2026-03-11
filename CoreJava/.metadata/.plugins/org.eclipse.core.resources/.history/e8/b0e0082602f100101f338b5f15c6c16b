@@ -1,0 +1,15 @@
+package exceptionHandling;
+
+public class Demo7 
+{
+	String s;
+	
+	public static void main(String[] args) 
+	{
+		Demo7 d1=new Demo7();
+		//we are trying to print the length of the uninitialized String. initially it has default "null" value.  
+		System.out.println(d1.s.length());
+		
+		
+	}
+}

@@ -1,0 +1,23 @@
+package exceptionHandling;
+
+public class Demo2 
+{
+	public static void main(String[] args) {
+		
+		//in our code if we get an exception and if we dont handle it, then it is called as abnormal termination.
+		System.out.println("start");
+		System.out.println(10/0);//exception occured it will terminate and it will not execute the remaining code.
+		System.out.println("end");
+		
+		/* here at line number 9,  we get "ArithmeticException".
+		 * when we dont handle the exception, 
+		 * control goes to the Default Exception Handler 
+		 * this Default Exception Handler will print the details of exception occured.
+		 * like it prints 
+		 * 1.name of the exception "ArithmeticException",
+		 * 2. dscription of the Exception " / by zero"
+		 * 3. it prints the stack trace means it prints the line number where exception occured in console.
+		 * 
+		 */
+	}
+}

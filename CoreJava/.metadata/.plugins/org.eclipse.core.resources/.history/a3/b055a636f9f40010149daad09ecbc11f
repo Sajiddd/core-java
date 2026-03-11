@@ -1,0 +1,23 @@
+package day9;
+import java.io.IOException;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+import io.github.bonigarcia.wdm.WebDriverManager;
+
+public class Demo4 
+{
+	static
+	{
+		WebDriverManager.chromedriver().setup();
+	}
+	public static void main(String[] args) throws IOException, InterruptedException
+	{
+		WebDriver driver=new ChromeDriver();
+		driver.get("https://online.actitime.com/xyz1/login.do");
+		
+		//findElements() method
+		
+		
+	}
+}

@@ -1,0 +1,27 @@
+package exceptionHandling;
+
+public class Demo8 
+{
+	String s;
+	public static void main(String[] args) 
+	{
+		Demo8 d1=new Demo8();
+		
+		//single try block can have multiple catch blocks
+		try
+		{
+			System.out.println(d1.s.length());
+			
+		}
+		catch (Exception e) 
+		{
+			System.out.println(e.getMessage());
+		}
+		catch (ArithmeticException e) 
+		{
+		
+		}
+		
+		
+	}
+}

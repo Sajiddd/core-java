@@ -1,0 +1,25 @@
+package array;
+
+import java.util.Set;
+
+public class Demo9 
+{
+	public static void main(String[] args)
+	{
+		//adding duplicate array elements to the set to return unique elements of array.
+		
+		//creating array with duplicate elements
+		int[] array=new int[4];
+		array[0]=10;
+		array[1]=10;
+		array[2]=20;
+		array[3]=20;
+		
+		//adding array to the set.
+		
+		//create a set
+		
+		
+		
+	}
+}

@@ -1,0 +1,12 @@
+package exceptionHandling;
+
+public class Demo1 
+{
+	public static void main(String[] args) 
+	{
+		/* Exception: UnExpected event is called as Exception.
+		 * example: number divided by zero. we cannot divide a number by zero. so we get exception.
+		 * 
+		 */
+	}
+}

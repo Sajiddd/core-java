@@ -1,0 +1,15 @@
+package stringContinued;
+
+public class Demo12 
+{
+	//converting given string's characters lower to upper, upper to lower.
+	
+	public static void main(String[] args)
+	{
+		String name="SAjiD";
+		for(int i=0;i<name.length();i++)
+		{
+			System.out.println(name.charAt(i));
+		}
+	}
+}

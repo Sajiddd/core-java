@@ -1,0 +1,49 @@
+package day8;
+import java.io.File;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.OutputType;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class Demo4 
+{
+	static
+	{
+		System.setProperty("webdriver.chrome.driver","./driver1/chromedriver.exe");
+	}
+	public static void main(String[] args) throws InterruptedException
+	{
+		//Automation script for taking Screenshot of error message. 
+		//open the browser
+		WebDriver driver=new ChromeDriver();
+		//enter the url
+		driver.get("https://online.actitime.com/xyz1/login.do");
+		//click on login button
+		driver.findElement(By.xpath("//div[text()='Login ']")).click();
+		//finding the error message using text() function in xpath.
+		//driver.findElement(By.xpath("//span[text()='Username or Password is invalid. Please try again.']")).click();
+		//we can also fetch it using and contains() function in xpath.
+		Thread.sleep(2000);
+		WebElement errorMsg = driver.findElement(By.xpath("//span[contains(text(),'invalid')]"));
+		//taking the screenshot of error message.
+		File screenShot = errorMsg.getScreenshotAs(OutputType.FILE);
+		String absolutePath = screenShot.getAbsolutePath();
+		System.out.println(absolutePath);//printing the path of the screenshot file.
+		
+		
+		
+		/*path of the screenshot C:\Users\Asus\AppData\Local\Temp\screenshot13202553251512445974.png
+		 * screenshot is stored in "Temp" folder with the extension "png".
+		 * so after execution screenshot gets deleted automatically.
+		 * so because of this reason we should copy paste it before it gets deleted.
+		 * for copy pasting the screenshot file we use copyFile() method which is present in FileUtils class.
+		 * if we dont have the FileUtils class then we should add the dependency of this class to our automation project
+		 * download the dependency from apache jar website 
+		 * we should copy paste this jar file to the automation project 
+		 * we should add this dependency to the build path.
+		 */
+		
+	}
+}

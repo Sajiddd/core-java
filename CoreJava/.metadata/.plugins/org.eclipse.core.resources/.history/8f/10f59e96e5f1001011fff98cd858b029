@@ -1,0 +1,26 @@
+package day5;
+
+public class Demo2 
+{
+	public static void main(String[] args) 
+	{
+		/* traversing:
+		 * travelling from one element to another element in html tree is called as traversing.
+		 * travelling from parent element to child element is called as forward traversing.
+		 * travelling from child element to parent element is called as backward traversing.
+		 * 
+		 * for forward traversing we use "/"
+		 * example: while finding the element in html tree, /html/body/div/input
+		 * for backward traversing we use "/.." example: //input/../../..
+		 * 
+		 * 
+		 * if we are getting multiple matches for xpath we use grouping index.
+		 * grouping index. here we use () to group xpath 
+		 * (//input[@value='Google Search'])[2]
+		 * 
+		 * 
+		 * using Contains() function in xpath.
+		 * (//input[contains(@value,'Feeling Lucky')])[2]
+		 */
+	}
+}
